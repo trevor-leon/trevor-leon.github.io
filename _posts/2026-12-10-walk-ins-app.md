@@ -1,3 +1,8 @@
+---
+layout: post
+title: "Walk-Ins App"
+---
+
 I created a simple walk-in appointment app in C#/MAUI as a hobby project. The user inputs their name and email to join a queue for a walk-in appointment. This data is stored in a database and managed by a back-end service to simulate the queue progressing.
 
 <img width="250" height="518" alt="Walkins1" src="https://github.com/user-attachments/assets/e3946485-3ff0-475e-8478-bed6bb32edd1" /> <img width="251" height="192" alt="Walkins2-edit" src="https://github.com/user-attachments/assets/cdc06770-add8-4fa8-a771-fe1660c9974e" />
